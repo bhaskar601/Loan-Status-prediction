@@ -51,15 +51,6 @@ This project develops a machine learning model to predict whether a loan applica
   - Married individuals show a higher approval rate, possibly due to dual income contributions.
 - **Application**: The model can be integrated into a financial institution's workflow to automate loan approval processes, improving efficiency and reducing manual effort.
 
-## Visualizations
-
-Below are sample visualizations from the EDA:
-- **Education vs. Loan Status**: Shows higher approval rates for graduates.
-  ![Education vs Loan Status](images/education_loan_status.png)
-- **Marital Status vs. Loan Status**: Indicates married applicants have a higher approval rate.
-  ![Marital Status vs Loan Status](images/married_loan_status.png)
-
-
 ## Future Improvements
 
 - Experiment with other machine learning models (e.g., Random Forest, XGBoost) to improve accuracy.
