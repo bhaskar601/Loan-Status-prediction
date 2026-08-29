@@ -67,13 +67,4 @@ Below are sample visualizations from the EDA:
 - Develop a web application to allow real-time loan eligibility predictions.
 - Incorporate additional features or datasets to enhance model robustness.
 
-
-
-## Contact
-
-For questions or contributions, feel free to reach out:
-- **Email**: [anaytondar55@gmail.com](mailto:anaytondar55@gmail.com)
-- **LinkedIn**: [linkedin.com/in/anay-tondar-66b06525b](https://www.linkedin.com/in/anay-tondar-66b06525b)
-- **GitHub**: [github.com/Anay100](https://github.com/Anay100)
-
 -----
